@@ -1,0 +1,344 @@
+@import url('https://fonts.googleapis.com/css2?family=Coiny&family=Roboto:wght@400;700&display=swap');
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #F2F2F2;
+    margin: 0 150px;
+}
+
+header {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px;
+    gap: 330px;
+}
+
+nav ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav ul li {
+    display: flex;
+    gap: 150px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #333333;
+    font-size: 24px;
+}
+
+#logo-header {
+    width: 240.79px;
+    height: 56.19px;
+    justify-content: space-between;
+    padding-left: 50px;
+}
+
+#indice {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px 0px 50px 50px;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+#container-somos-wappas {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding: 50px;
+}
+
+#somos-wappas {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+#somos {
+    font-size: 40px;
+    font-weight: 400;
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+    color: black;
+}
+
+#wappas {
+    margin: -10px;
+    padding: 0;
+    font-weight: 400;
+    font-size: 88.28px;
+    align-items: flex-start;
+    justify-content: left;
+}
+
+span {
+    margin: 5px;
+    font-family: 'Coiny', sans-serif;
+    width: 584.54px;
+    height: 113.56px;
+}
+
+#foto-png{
+    width: 687.79px;
+    height: 549.45px;
+    object-fit: contain;
+    justify-content: right;
+}
+
+#gestion{
+    font-family: 'Roboto', sans-serif;
+    font-size: 24px;
+    font-weight: 400;
+}
+
+h1 {
+    font-family: 'Coiny', sans-serif;
+    color: black;
+}
+
+h2 {
+    font-size: 40.86px;
+}
+
+h3 {
+    color: black;
+    font-size: 20px;
+    background-color: #FCEE21;
+    width: fit-content;
+}
+
+#managers {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px;
+}
+
+#sofi-juli {
+    padding: 50px;
+}
+
+#servicios {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px;
+}
+
+.subtitulo-parrafo {
+    margin: 0px 0px 5px 0px;
+    font-size: 26.42px;
+    font-weight: 900;
+}
+
+.parrafo {
+    margin: 0px;
+    font-size: 22px;
+}
+
+#lista-servicios {
+    max-width: 500px;
+}
+
+ol {
+    font-weight: 400;
+    list-style-position: inside;
+    width: fit-content;
+    padding-left: 20px;
+    font-weight: 400;
+}
+
+li {
+    margin-bottom: 10px;
+    font-size: 24px;
+}
+
+.siete {
+    background-color: #FCEE21;
+    font-weight: bold;
+    width: fit-content;
+}
+
+#contacto, #logos {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 50px 0;
+}
+
+label {
+    font-weight: bold;
+}
+
+.span-form {
+    color: #C1272D;
+}
+
+#consulta {
+    justify-content: left;
+    align-items: flex-start;
+}
+
+#formulario {
+    width: 535.29px;
+}
+
+#contactemos {
+    background-color: black;
+    color: white;
+    display: inline-flex;
+    font-size: 50px;
+}
+
+h4 {
+    background-color: black;
+    color: white;
+    display: inline-block;
+    font-size: 50px;
+}
+
+#contacto p {
+    background-color: #FCEE21;
+    display: inline-block;
+    padding: 5px 10px;
+}
+
+#queres #con-vos {
+    margin: 0px;
+    margin-bottom: 5px;
+    display: inline-flex;
+}
+
+#con-vos {
+    margin: 10px 0px 10px 0px;
+}
+
+#envianos-consulta {
+    font-family: 'Roboto', sans-serif;
+    font-size: 30px;
+    font-weight: 700;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+input {
+    background-color: #FFFFFF;
+    width: 535.12px;
+    height: 54.32px;
+    box-sizing: border-box;
+    border: 2px solid black;
+    border-radius: 0;
+    outline: none;
+}
+
+label {
+    margin: 10px 0px 10px 0px;
+}
+
+textarea {
+    background-color: #FFFFFF;
+    width: 535.12px;
+    height: 173.98px;
+    resize: none;
+    box-sizing: border-box;
+    border: 2px solid black;
+    border-radius: 0;
+    padding: 10px;
+    outline: none;
+}
+
+.imagen-servicios img {
+    width: 552px;
+    height: auto;
+}
+
+#logos {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px 0;
+}
+
+.contenedor-iconos {
+    width: 1300px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.texto-redes {
+    display: flex;
+    align-items: center;
+}
+
+#instagram {
+    width: 100px;
+}
+
+#dribble {
+    width: 100px;
+}
+
+#linkedin {
+    width: 100px;
+}
+
+#facebook {
+    width: 100px;
+}
+
+#botones {
+    height: 1px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 15px;
+    border: none;
+}
+
+#boton-borrar, button {
+    width: 150px;
+    height: 30px;
+    background-color: black;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    cursor: pointer;
+}
+
+footer {
+    background-color: #FCEE21;
+    margin-left: -150px;
+    margin-right: -150px;
+    padding-left: 150px;
+    padding-right: 150px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+footer h1 {
+    font-size: 33px;
+}
+
+footer a {
+    color: black;
+    justify-content: space-between;
+    padding-left: 80px;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 21px;
+}
